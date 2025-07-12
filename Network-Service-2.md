@@ -1,10 +1,16 @@
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.001.png)
+
+![imagen](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.001.png)
 
 ` `***Task 1 - Get Connected***
 
 Ready? Let's get going!
 
 No answer needed
+
+
+
+
+
 
 ***Task 2 - Understanding NFS***
 
