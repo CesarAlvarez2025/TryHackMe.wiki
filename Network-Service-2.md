@@ -1,5 +1,5 @@
 
-![imagen](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.001.png)
+![imagen](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.001.png)
 
 ` `***Task 1 - Get Connected***
 
@@ -62,7 +62,7 @@ Now, use /usr/sbin/showmount -e [IP] to list the NFS shares, what is the name of
 
 /home
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.002.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.002.png)
 
 Time to mount the share to our local machine!
 
@@ -72,9 +72,9 @@ Then, use the mount command we broke down earlier to mount the NFS share to your
 
 Cappucino
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.003.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.003.png)
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.004.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.004.png)
 
 Have a look inside this directory, look at the files. Looks like  we're inside a user's home directory...
 
@@ -84,20 +84,20 @@ Interesting! Let's do a bit of research now, have a look through the folders. Wh
 
 .ssh
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.005.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.005.png)
 
 Which of these keys is most useful to us?
 
 id\_rsa
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.006.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.006.png)
 
 
 Copy this file to a different location your local machine, and change the permissions to "600" using "chmod 600 [file]".
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.007.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.007.png)
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.008.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.008.png)
 
 Assuming we were right about what type of directory this is, we can pretty easily work out the name of the user this key corresponds to.
 
@@ -105,7 +105,7 @@ Can we log into the machine using ssh -i <key-file> <username>@<ip> ? (Y/N)
 
 Y
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.009.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.009.png)
 
 ***Task 3 - Enumerating SMB***
 
@@ -116,7 +116,7 @@ Y
 
 3
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.010.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.010.png)
 
 ***What ports is SMB running on? Provide the ports in ascending order.***
 
@@ -130,9 +130,9 @@ Workgroup
 
 
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.011.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.011.png)
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.012.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.012.png)
 
 
 
@@ -142,7 +142,7 @@ Workgroup
 
 
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.013.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.013.png)
 
 ***What operating system version is running?***   
 
@@ -150,7 +150,7 @@ Workgroup
 
 
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.014.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.014.png)
 
 ***What share sticks out as something we might want to investigate?***  
 
@@ -158,7 +158,7 @@ Profiles
 
 
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.015.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.015.png)
 
 
 
@@ -178,30 +178,30 @@ Profiles
 
 ***S***
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.016.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.016.png)
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.017.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.017.png)
 
 ***Let's do a sanity check, let's check the permissions of the "bash" executable using "ls -la bash". What does the permission set look like? Make sure that it ends with -sr-x.***
 
 ***-rwsr-sr-x***
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.018.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.018.png)
 
 
 ***Now, SSH into the machine as the user. List the directory to make sure the bash executable is there. Now, the moment of truth. Lets run it with "./bash -p". The -p persists the permissions, so that it can run as root with SUID- as otherwise bash will sometimes drop the permissions.***
 
 ***No answer needed***
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.019.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.019.png)
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.020.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.020.png)
 
 ***Great! If all's gone well you should have a shell as root! What's the root flag?***
 
 ***THM{nfs\_got\_pwned}***
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.021.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.021.png)
 
 ***Task 5 - Understanding SMTP***
 
@@ -243,7 +243,7 @@ Profiles
 
 ***25***
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.022.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.022.png)
 
 ***Okay, now we know what port we should be targeting, let's start up Metasploit. What command do we use to do this?***
 
@@ -253,7 +253,7 @@ Profiles
 
 ***msfconsole***
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.023.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.023.png)
 
 ***Let's search for the module "smtp\_version", what's it's full module name?***
 
@@ -263,35 +263,35 @@ Profiles
 
 ***Options***
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.024.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.024.png)
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.025.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.025.png)
 
 ***Have a look through the options, does everything seem correct? What is the option we need to set?***
 
 ***RHOSTS***
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.026.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.026.png)
 
 
 ***Set that to the correct value for your target machine. Then run the exploit. What's the system mail name?***
 
 ***polosmtp.home***
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.027.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.027.png)
 
 
 ***What Mail Transfer Agent (MTA) is running the SMTP server? This will require some external research.***
 
 ***Postfix***
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.028.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.028.png)
 
 ***Good! We've now got a good amount of information on the target system to move onto the next stage. Let's search for the module "smtp\_enum", what's it's full module name?***
 
 ***auxiliary/scanner/smtp/smtp\_enum***
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.029.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.029.png)
 
 
 ***We're going to be using the "top-usernames-shortlist.txt" wordlist from the Usernames subsection of seclists (/usr/share/wordlists/SecLists/Usernames if you have it installed).***
@@ -302,13 +302,13 @@ Profiles
 
 ***USER\_FILE***
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.030.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.030.png)
 
 ***Once we've set this option, what is the other essential paramater we need to set?***
 
 ***RHOSTS***
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.031.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.031.png)
 
 ***Now, run the exploit, this may take a few minutes, so grab a cup of tea, coffee, water. Keep yourself hydrated!***
 
@@ -318,7 +318,7 @@ Profiles
 
 ***Administrator***
 
-![](Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.032.png)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.032.png)
 
 
 
