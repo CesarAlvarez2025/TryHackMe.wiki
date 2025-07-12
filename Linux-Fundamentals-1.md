@@ -6,7 +6,7 @@
 
 - **Task 2 -  A Bit of Background on Linux**
 
-  - Al preguntarnos cuando fue la primera versión de busque en Internet la primera versión de Linux
+  - Al preguntarnos cuando fue la primera versión se  busco en Internet la primera versión de Linux
 
     ![](https://github.com/CesarAlvarez2025/TryHackMe/tree/main/imagenes/Aspose.Words.ab104624-2c8e-4e82-9189-f227a1a931c6.002.png)
 
