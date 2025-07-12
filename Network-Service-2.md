@@ -1,6 +1,6 @@
 ![imagen](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.001.png)
 
-` `***Task 1 - Get Connected***
+# ` `***Task 1 - Get Connected***
 
 Ready? Let's get going!
 
@@ -11,7 +11,7 @@ Ready? Let's get going!
 
 
 
-***Task 2 - Understanding NFS***
+# ***Task 2 - Understanding NFS***
 
 Answer the questions below
 
@@ -106,7 +106,7 @@ Can we log into the machine using ssh -i <key-file> <username>@<ip> ? (Y/N)
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.009.png)
 
-***Task 3 - Enumerating SMB***
+# ***Task 3 - Enumerating SMB***
 
 
 
@@ -161,7 +161,7 @@ Can we log into the machine using ssh -i <key-file> <username>@<ip> ? (Y/N)
 
 
 
-***Task 4 - Exploiting NFS***
+# ***Task 4 - Exploiting NFS***
 
 ***Answer the questions below***
 
@@ -202,7 +202,7 @@ Can we log into the machine using ssh -i <key-file> <username>@<ip> ? (Y/N)
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.021.png)
 
-***Task 5 - Understanding SMTP***
+# ***Task 5 - Understanding SMTP***
 
 ***What does SMTP stand for?***
 
@@ -236,7 +236,7 @@ Can we log into the machine using ssh -i <key-file> <username>@<ip> ? (Y/N)
 
 >***Y***
 
-***Task 6 - Enumerating SMTP***
+# ***Task 6 - Enumerating SMTP***
 
 ***First, lets run a port scan against the target machine, same as last time. What port is SMTP running on?***
 
