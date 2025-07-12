@@ -4,7 +4,7 @@
 
 Ready? Let's get going!
 
-No answer needed
+> No answer needed
 
 
 
@@ -17,49 +17,49 @@ Answer the questions below
 
 What does NFS stand for?
 
-Network File System
+> Network File System
 
 What process allows an NFS client to interact with a remote directory as though it was a physical device?
 
-Mounting
+>Mounting
 
 What does NFS use to represent files and directories on the server?
 
-file handle
+>file handle
 
 What protocol does NFS use to communicate between the server and client?
 
-RPC
+>RPC
 
 What two pieces of user data does the NFS server take as parameters for controlling user permissions? Format: parameter 1 / parameter 2
 
-user id / group id
+>user id / group id
 
 Can a Windows NFS server share files with a Linux client? (Y/N)
 
-Y
+>Y
 
 Can a Linux NFS server share files with a MacOS client? (Y/N)
 
-Y
+>Y
 
 What is the latest version of NFS? [released in 2016, but is still up to date as of 2020] This will require external research.
 
-4\.2
+>4\.2
 
 Run an nmap scan of your choice.
 
 How many ports are open on the target machine?
 
-7
+>7
 
 Which port contains the service we're looking to enumerate?
 
-2049
+>2049
 
 Now, use /usr/sbin/showmount -e [IP] to list the NFS shares, what is the name of the visible share?
 
-/home
+>/home
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.002.png)
 
@@ -69,7 +69,7 @@ First, use "mkdir /tmp/mount" to create a directory on your machine to mount the
 
 Then, use the mount command we broke down earlier to mount the NFS share to your local machine. Change directory to where you mounted the share- what is the name of the folder inside?
 
-Cappucino
+>Cappucino
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.003.png)
 
@@ -77,17 +77,17 @@ Cappucino
 
 Have a look inside this directory, look at the files. Looks like  we're inside a user's home directory...
 
-No answer needed
+>No answer needed
 
 Interesting! Let's do a bit of research now, have a look through the folders. Which of these folders could contain keys that would give us remote access to the server?
 
-.ssh
+>.ssh
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.005.png)
 
 Which of these keys is most useful to us?
 
-id\_rsa
+>id\_rsa
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.006.png)
 
@@ -102,7 +102,7 @@ Assuming we were right about what type of directory this is, we can pretty easil
 
 Can we log into the machine using ssh -i <key-file> <username>@<ip> ? (Y/N)
 
-Y
+>Y
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.009.png)
 
@@ -113,19 +113,19 @@ Y
 
 ***Conduct an nmap scan of your choosing, How many ports are open?***
 
-3
+>3
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.010.png)
 
 ***What ports is SMB running on? Provide the ports in ascending order.***
 
-139-445
+>139-445
 
 ***Let's get started with Enum4Linux, conduct a full basic enumeration. For starters,*** 
 
 ***what is the workgroup name?*** 
 
-Workgroup
+>Workgroup
 
 
 
@@ -137,7 +137,7 @@ Workgroup
 
 ***What comes up as the name of the machine?***  
 
-` `POLOSMB
+>POLOSMB
 
 
 
@@ -145,7 +145,7 @@ Workgroup
 
 ***What operating system version is running?***   
 
-6\.1
+>6\.1
 
 
 
@@ -153,7 +153,7 @@ Workgroup
 
 ***What share sticks out as something we might want to investigate?***  
 
-Profiles
+>Profiles
 
 
 
@@ -167,15 +167,15 @@ Profiles
 
 ***First, change directory to the mount point on your machine, where the NFS share should still be mounted, and then into the user's home directory.***
 
-***No answer needed***
+>No answer needed
 
 ***Download the bash executable to your Downloads directory. Then use "cp ~/Downloads/bash ." to copy the bash executable to the NFS share. The copied bash shell must be owned by a root user, you can set this using "sudo chown root bash"***
 
-***No answer needed***
+>No answer needed
 
 ***Now, we're going to add the SUID bit permission to the bash executable we just copied to the share using "sudo chmod +[permission] bash". What letter do we use to set the SUID bit set using chmod?***
 
-***S***
+>***S***
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.016.png)
 
@@ -183,14 +183,14 @@ Profiles
 
 ***Let's do a sanity check, let's check the permissions of the "bash" executable using "ls -la bash". What does the permission set look like? Make sure that it ends with -sr-x.***
 
-***-rwsr-sr-x***
+>***-rwsr-sr-x***
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.018.png)
 
 
 ***Now, SSH into the machine as the user. List the directory to make sure the bash executable is there. Now, the moment of truth. Lets run it with "./bash -p". The -p persists the permissions, so that it can run as root with SUID- as otherwise bash will sometimes drop the permissions.***
 
-***No answer needed***
+>***No answer needed***
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.019.png)
 
@@ -198,7 +198,7 @@ Profiles
 
 ***Great! If all's gone well you should have a shell as root! What's the root flag?***
 
-***THM{nfs\_got\_pwned}***
+>***THM{nfs\_got\_pwned}***
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.021.png)
 
@@ -206,41 +206,41 @@ Profiles
 
 ***What does SMTP stand for?***
 
-***Simple Mail Transfer Protocol***
+>***Simple Mail Transfer Protocol***
 
 ***What does SMTP handle the sending of? (answer in plural)***
 
-***emails***
+>***emails***
 
 ***What is the first step in the SMTP process?***
 
-***SMTP handshake***
+>***SMTP handshake***
 
 ***What is the default SMTP port?***
 
-***25***
+>***25***
 
 ***Where does the SMTP server send the email if the recipient's server is not available?***
 
-***smtp queue***
+>***smtp queue***
 
 ***On what server does the Email ultimately end up on?***
 
-***POP/IMAP***
+>***POP/IMAP***
 
 ***Can a Linux machine run an SMTP server? (Y/N)***
 
-***Y***
+>***Y***
 
 ***Can a Windows machine run an SMTP server? (Y/N)***
 
-***Y***
+>***Y***
 
 ***Task 6 - Enumerating SMTP***
 
 ***First, lets run a port scan against the target machine, same as last time. What port is SMTP running on?***
 
-***25***
+>***25***
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.022.png)
 
@@ -250,13 +250,13 @@ Profiles
 
 ***https://tryhackme.com/module/metasploit***
 
-***msfconsole***
+>***msfconsole***
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.023.png)
 
 ***Let's search for the module "smtp\_version", what's it's full module name?***
 
-***auxiliary/scanner/smtp/smtp\_version***
+>***auxiliary/scanner/smtp/smtp\_version***
 
 ***Great, now- select the module and list the options. How do we do this?***
 
@@ -268,27 +268,27 @@ Profiles
 
 ***Have a look through the options, does everything seem correct? What is the option we need to set?***
 
-***RHOSTS***
+>***RHOSTS***
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.026.png)
 
 
 ***Set that to the correct value for your target machine. Then run the exploit. What's the system mail name?***
 
-***polosmtp.home***
+>***polosmtp.home***
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.027.png)
 
 
 ***What Mail Transfer Agent (MTA) is running the SMTP server? This will require some external research.***
 
-***Postfix***
+>***Postfix***
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.028.png)
 
 ***Good! We've now got a good amount of information on the target system to move onto the next stage. Let's search for the module "smtp\_enum", what's it's full module name?***
 
-***auxiliary/scanner/smtp/smtp\_enum***
+>***auxiliary/scanner/smtp/smtp\_enum***
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.029.png)
 
@@ -299,23 +299,23 @@ Profiles
 
 ***What option do we need to set to the wordlist's path?***
 
-***USER\_FILE***
+>***USER\_FILE***
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.030.png)
 
 ***Once we've set this option, what is the other essential paramater we need to set?***
 
-***RHOSTS***
+>***RHOSTS***
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.031.png)
 
 ***Now, run the exploit, this may take a few minutes, so grab a cup of tea, coffee, water. Keep yourself hydrated!***
 
-***No answer needed***
+>***No answer needed***
 
 ***Okay! Now that's finished, what username is returned?***
 
-***Administrator***
+>***Administrator***
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.032.png)
 
