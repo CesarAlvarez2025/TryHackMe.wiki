@@ -1,9 +1,7 @@
 Free Roadmap - TryHackMe
 
-Novedad
-16 de enero
 
-Cyber Security Basics
+_Cyber Security Basics_
 
 Acquire the basic cyber security skills required to get started in cyber security.
 
@@ -15,7 +13,7 @@ https://tryhackme.com/r/room/cybergovernanceregulation
 
 https://tryhackme.com/r/room/cyberkillchainzmt
 
-Fundamental skills
+_Fundamental skills_
 
 Acquire the fundamental skills needed to enter any career in the industry.
 
@@ -39,11 +37,11 @@ https://tryhackme.com/r/room/howwebsiteswork
 
 https://tryhackme.com/r/room/puttingitalltogether
 
-Cyber Security Career Skills
+_Cyber Security Career Skills_
 
 Master the specific skills necessary for your career of interest. Not sure which career path is right for you? Take our career quiz to find out.
 
-Security Analyst
+_Security Analyst_
 
 Master your first steps to become a Security Analyst.
 
@@ -67,7 +65,7 @@ https://tryhackme.com/r/room/threatinteltools
 
 https://tryhackme.com/r/room/phishingemails1tryoe
 
-Security Analyst
+_Security Analyst_
 
 Master your first steps to become a Security Analyst.
 
@@ -85,7 +83,7 @@ https://tryhackme.com/r/room/furthernmap
 
 https://tryhackme.com/r/room/metasploitintro
 
-Security Engineer
+_Security Engineer_
 
 Master your first steps to become a Security Engineer.
 
