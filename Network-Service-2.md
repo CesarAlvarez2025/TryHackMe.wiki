@@ -7,8 +7,7 @@ Ready? Let's get going!
 > No answer needed
 
 
-
-
+***
 
 
 # ***Task 2 - Understanding NFS***
@@ -106,6 +105,10 @@ Can we log into the machine using ssh -i <key-file> <username>@<ip> ? (Y/N)
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.009.png)
 
+
+***
+
+
 # ***Task 3 - Enumerating SMB***
 
 
@@ -160,6 +163,8 @@ Can we log into the machine using ssh -i <key-file> <username>@<ip> ? (Y/N)
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.015.png)
 
 
+***
+
 
 # ***Task 4 - Exploiting NFS***
 
@@ -202,6 +207,11 @@ Can we log into the machine using ssh -i <key-file> <username>@<ip> ? (Y/N)
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.021.png)
 
+
+***
+
+
+
 # ***Task 5 - Understanding SMTP***
 
 ***What does SMTP stand for?***
@@ -235,6 +245,12 @@ Can we log into the machine using ssh -i <key-file> <username>@<ip> ? (Y/N)
 ***Can a Windows machine run an SMTP server? (Y/N)***
 
 >***Y***
+
+
+
+***
+
+
 
 # ***Task 6 - Enumerating SMTP***
 
