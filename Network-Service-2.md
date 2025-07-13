@@ -336,6 +336,17 @@ Can we log into the machine using ssh -i <key-file> <username>@<ip> ? (Y/N)
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.8186082e-54b1-4eaa-a955-57db961e8ab1.032.png)
 
 
+***
+
+# Task 7 - Exploiting SMTP
+
+What is the password of the user we found during our enumeration stage?
+> alejandro
+
+Great! Now, let's SSH into the server as the user, what is contents of smtp.txt
+>THM{who_knew_email_servers_were_c00l?}
+
+
 
 
 
