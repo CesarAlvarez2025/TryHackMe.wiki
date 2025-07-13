@@ -2,7 +2,13 @@
 
 # ***Task 1 -  Get Connected***
 
+
+
 En esta tarea nos da la bienvenida y nos dice que esta sala se exploraran las vulnerabilidades comunes de los servicios de Red y configuraciones erróneas
+
+
+***
+
 
 # ***Task 2 - Understanding SMB***
 
@@ -23,6 +29,8 @@ What protocol suite do clients use to connect to the server?    
 What systems does Samba run on?
 
 >Unix
+
+***
 
 # ***Task 3 - Enumerating SMB***
 
@@ -61,6 +69,9 @@ What operating system **version** is running?    
 >Profiles
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.d0b92c9a-dc16-4fd8-923d-9fe9e4ebfcf5.006.png)
+
+
+***
 
 
 # ***Task 4 - Exploiting SMB***
@@ -120,7 +131,7 @@ What is the smb.txt flag?
 
 
 
-
+***
 
 # ***Task 5 - Understanding Telnet***
 
@@ -141,6 +152,8 @@ How would you connect to a Telnet server with the IP 10.10.10.3 on port 23?
 The lack of what, means that all Telnet communication is in plaintext?
 
 >encryption
+
+***
 
 
 # ***Task 6 - Enumerating Telnet***
@@ -179,7 +192,7 @@ Always keep a note of information you find during your enumeration stage, so you
 >No answer needed
 
 
-
+***
 
 # ***Task 7-  Exploiting Telnet***
 
@@ -252,7 +265,7 @@ Success! What is the contents of flag.txt?
 
 
 
-
+***
 
 <a name="11"></a>
 
@@ -264,19 +277,19 @@ Answer the questions below
 
 What communications model does FTP use?
 
-client-server
+>client-server
 
 What's the standard FTP port?
 
-21
+>21
 
 How many modes of FTP connection are there?    
 
-2(Pasivo y Activo)
+>2(Pasivo y Activo)
 
 
 
-
+***
 
 
 
@@ -290,11 +303,11 @@ Run an nmap scan of your choice.
 
 How many **ports** are open on the target machine? 
 
-3
+>3
 
 What **port** is ftp running on?
 
-21
+>21
 
 What **variant** of FTP is running on it?  
 
@@ -337,7 +350,7 @@ Para ello nos conectamos el servidor con el comando ftp ip 10.10 1.76.254 con el
 What do we think a possible username 
 could be?
 
-mike
+>mike
 
 El posible usuario para conectarse seria viendo que hay en el archivo para ellos lo bajamos con el comando get a la maquina nuestra. Y luego lo abrimos con el comando MORE    
 
@@ -367,7 +380,7 @@ Using this information, let's try and **bruteforce** the password of the FTP Ser
 
 What is the password for the user "mike"?
 
-Password
+>Password
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.d0b92c9a-dc16-4fd8-923d-9fe9e4ebfcf5.017.png)
 
@@ -414,7 +427,7 @@ Ejecutamos el comando hydra con su flag
 
 **What is ftp.txt?**
 
-**Por ultimo con el comando cat archivo fpt.txt  abrimos el archivo y leemos su contenido**
+>**Por ultimo con el comando cat archivo fpt.txt  abrimos el archivo y leemos su contenido**
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.d0b92c9a-dc16-4fd8-923d-9fe9e4ebfcf5.019.png)
 
