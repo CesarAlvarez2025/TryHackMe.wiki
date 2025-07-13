@@ -352,6 +352,26 @@ Great! Now, let's SSH into the server as the user, what is contents of smtp.txt
 ![3](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/3.jpg)
 ![4](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/4.jpg)
 
+***
+
+ # _Task 8 - Understanding MySQL_
+
+What type of software is MySQL?
+>relational database management system
+
+What language is MySQL based on?
+>SQL
+
+What communication model does MySQL use?
+>client-server
+
+What is a common application of MySQL?
+>back end database
+
+What major social network uses MySQL as their back-end database? This will require further research.
+>Facebook
+
+
 
 
 
