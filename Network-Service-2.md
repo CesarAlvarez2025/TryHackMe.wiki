@@ -338,7 +338,7 @@ Can we log into the machine using ssh -i <key-file> <username>@<ip> ? (Y/N)
 
 ***
 
-# Task 7 - Exploiting SMTP
+ # _Task 7 - Exploiting SMTP_
 
 What is the password of the user we found during our enumeration stage?
 > alejandro
