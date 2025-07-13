@@ -4,7 +4,7 @@
 
 En esta tarea nos da la bienvenida y nos dice que esta sala se exploraran las vulnerabilidades comunes de los servicios de Red y configuraciones erróneas
 
-#***Task 2 - Understanding SMB***
+# ***Task 2 - Understanding SMB***
 
 Nos explica que es samba y cómo funciona
 
@@ -24,7 +24,7 @@ What systems does Samba run on?
 
 Unix
 
-#***Task 3 - Enumerating SMB***
+# ***Task 3 - Enumerating SMB***
 
 Conduct an nmap scan of your choosing, How many ports are open?
 
@@ -62,7 +62,8 @@ Profiles
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.d0b92c9a-dc16-4fd8-923d-9fe9e4ebfcf5.006.png)
 
-#***Task 4 - Exploiting SMB***
+
+# ***Task 4 - Exploiting SMB***
 
 Nos enseña a explotar samba con el comando:
 
@@ -121,7 +122,7 @@ THM{smb\_is\_fun\_eh?}
 
 
 
-#***Task 5 - Understanding Telnet***
+# ***Task 5 - Understanding Telnet***
 
 Nos enseña que es el servicio Telnet y lo diferencia de SSH que van encriptado los datos
 
@@ -141,7 +142,8 @@ The lack of what, means that all Telnet communication is in plaintext?
 
 encryption
 
-#***Task 6 - Enumerating Telnet***
+
+# ***Task 6 - Enumerating Telnet***
 
 How many **ports** are open on the target machine?
 Note: you may need to scan non-standard ports too.
@@ -179,7 +181,7 @@ No answer needed
 
 
 
-#***Task 7-  Exploiting Telnet***
+# ***Task 7-  Exploiting Telnet***
 
 Nos explica como explotar un telnet con reverse shell y usando netcat
 
@@ -253,7 +255,8 @@ THM{y0u\_g0t\_th3\_t3ln3t\_fl4g}
 
 
 <a name="11"></a>
-#***Task 8- Understanding FTP***
+
+# ***Task 8- Understanding FTP***
 
 Nos explica que es FTP y los dos modos activo y pasivo la diferencia
 
@@ -279,7 +282,7 @@ How many modes of FTP connection are there?
 
 
 
-#***Task 9 -  Enumerating FTP***
+# ***Task 9 -  Enumerating FTP***
 
 
 
@@ -348,7 +351,7 @@ El posible usuario para conectarse seria viendo que hay en el archivo para ellos
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.d0b92c9a-dc16-4fd8-923d-9fe9e4ebfcf5.016.png)  
 
 
-#***Task 10-Exploiting FTP***
+# ***Task 10-Exploiting FTP***
 
 **N**os explica que una de las formas de explotar el servicio ftp seria conociendo el usuario o averiguando el mismo y luego hacer fuerza bruta de la contraseña
 
