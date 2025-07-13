@@ -128,19 +128,19 @@ Nos enseña que es el servicio Telnet y lo diferencia de SSH que van encriptado 
 
 Is Telnet a client-server protocol (Y/N)?
 
-Y
+>Y
 
 Is Telnet a client-server protocol (Y/N)?
 
-SSH
+>SSH
 
 How would you connect to a Telnet server with the IP 10.10.10.3 on port 23?
 
-telnet 10.10.10.3 23
+>telnet 10.10.10.3 23
 
 The lack of what, means that all Telnet communication is in plaintext?
 
-encryption
+>encryption
 
 
 # ***Task 6 - Enumerating Telnet***
@@ -148,35 +148,35 @@ encryption
 How many **ports** are open on the target machine?
 Note: you may need to scan non-standard ports too.
 
-1
+>1
 
 What **port** is this?
 
-8012
+>8012
 
 This port is unassigned, but still lists the **protocol** it's using, what protocol is this?     
 
-Tcp
+>Tcp
 
 This port is unassigned, but still lists the **protocol** it's using, what protocol is this?     
 
-0
+>0
 
 Always keep a note of information you find during your enumeration stage, so you can refer back to it when you move on to try exploits.
 
-No answer needed
+>No answer needed
 
 Based on the title returned to us, what do we think this port could be **used for**?
 
-a backdoor
+>a backdoor
 
 Who could it belong to? Gathering possible **usernames** is an important step in enumeration.
 
-Skidy
+>Skidy
 
 Always keep a note of information you find during your enumeration stage, so you can refer back to it when you move on to try exploits.
 
-No answer needed
+>No answer needed
 
 
 
@@ -187,31 +187,31 @@ Nos explica como explotar un telnet con reverse shell y usando netcat
 
 Okay, let's try and connect to this telnet port! If you get stuck, have a look at the syntax for connecting outlined above.
 
-No answer needed
+>No answer needed
 
 Great! It's an open telnet connection! What welcome message do we receive?
 
-SKIDY'S BACKDOOR.
+>SKIDY'S BACKDOOR.
 
 Let's try executing some commands, do we get a return on any input we enter into the telnet session? (Y/N)
 
-N
+>N
 
 Hmm... that's strange. Let's check to see if what we're typing is being executed as a system command.
 
-No answer needed
+>No answer needed
 
 This starts a tcpdump listener, specifically listening for ICMP traffic, which pings operate on.
 
-No answer needed
+>No answer needed
 
 Now, use the command **"ping [local THM ip] -c 1"** through the telnet session to see if we're able to execute system commands. Do we receive any pings? Note, you need to preface this with .RUN (Y/N)
 
-Y
+>Y
 
 Great! This means that we are able to execute system commands AND that we are able to reach our local machine. Now let's have some fun!
 
-No answer needed
+>No answer needed
 
 We're going to generate a reverse shell payload using msfvenom.This will generate and encode a netcat reverse shell for us. Here's our syntax:
 
@@ -227,7 +227,7 @@ R = export the payload in raw format
 
 What word does the generated payload start with?
 
-Mkfifo
+>Mkfifo
 
 Perfect. We're nearly there. Now all we need to do is start a netcat listener on our local machine. We do this using:
 
@@ -235,15 +235,15 @@ Perfect. We're nearly there. Now all we need to do is start a netcat listener on
 
 What would the command look like for the listening port we selected in our payload?
 
-nc -lvnp 4444
+>nc -lvnp 4444
 
 Great! Now that's running, we need to copy and paste our msfvenom payload into the telnet session and run it as a command. Hopefully- this will give us a shell on the target machine!
 
-No answer needed
+>No answer needed
 
 Success! What is the contents of flag.txt?
 
-THM{y0u\_g0t\_th3\_t3ln3t\_fl4g}
+>THM{y0u\_g0t\_th3\_t3ln3t\_fl4g}
 
 
 
