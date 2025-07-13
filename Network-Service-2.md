@@ -343,8 +343,14 @@ Can we log into the machine using ssh -i <key-file> <username>@<ip> ? (Y/N)
 What is the password of the user we found during our enumeration stage?
 > alejandro
 
+![1](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/1.jpg)
+![2](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/2.jpg)
+
 Great! Now, let's SSH into the server as the user, what is contents of smtp.txt
 >THM{who_knew_email_servers_were_c00l?}
+
+![3](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/3.jpg)
+![4](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/4.jpg)
 
 
 
