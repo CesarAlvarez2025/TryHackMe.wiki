@@ -10,31 +10,31 @@ Nos explica que es samba y cómo funciona
 
 What does SMB stand for?    
 
-Server Message Block
+>Server Message Block
 
 What type of protocol is SMB?    
 
-Response-request
+>Response-request
 
 What protocol suite do clients use to connect to the server?    
 
-TCP/IP
+>TCP/IP
 
 What systems does Samba run on?
 
-Unix
+>Unix
 
 # ***Task 3 - Enumerating SMB***
 
 Conduct an nmap scan of your choosing, How many ports are open?
 
-3
+>3
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.d0b92c9a-dc16-4fd8-923d-9fe9e4ebfcf5.001.png)
 
 What ports is **SMB** running on? Provide the ports in ascending order.
 
-139/445
+>139/445
 
 What ports is **SMB** running on? Provide the ports in ascending order.
 
@@ -42,23 +42,23 @@ What ports is **SMB** running on? Provide the ports in ascending order.
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.d0b92c9a-dc16-4fd8-923d-9fe9e4ebfcf5.003.png)
 
-WORKGROUP
+>WORKGROUP
 
 What comes up as the **name** of the machine?      
 
-POLOSMB
+>POLOSMB
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.d0b92c9a-dc16-4fd8-923d-9fe9e4ebfcf5.004.png)
 
 What operating system **version** is running?    
 
-6\.1
+>6\.1
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.d0b92c9a-dc16-4fd8-923d-9fe9e4ebfcf5.005.png)
 
 What operating system **version** is running?    
 
-Profiles
+>Profiles
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.d0b92c9a-dc16-4fd8-923d-9fe9e4ebfcf5.006.png)
 
@@ -85,27 +85,27 @@ Acá elegimos la carpeta .shh. Y listamos lo importante
 
 Does the share allow anonymous access? Y/N?
 
-Y
+>Y
 
 Great! Have a look around for any interesting documents that could contain valuable information. Who can we assume this profile folder belongs to?
 
-John Cactus
+>John Cactus
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.d0b92c9a-dc16-4fd8-923d-9fe9e4ebfcf5.009.png)
 
 What service has been configured to allow him to work from home?
 
-Ssh
+>Ssh
 
 Okay! Now we know this, what directory on the share should we look in?
 
-.ssh
+>.ssh
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.d0b92c9a-dc16-4fd8-923d-9fe9e4ebfcf5.010.png)
 
 This directory contains authentication keys that allow a user to authenticate themselves on, and then access, a server. Which of these keys is most useful to us?
 
-id\_rsa
+>id\_rsa
 
 
 Download this file to your local machine, and change the permissions to "600" using "chmod 600 [file]".
@@ -116,7 +116,7 @@ What is the smb.txt flag?
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.d0b92c9a-dc16-4fd8-923d-9fe9e4ebfcf5.011.png)
 
-THM{smb\_is\_fun\_eh?}
+>THM{smb\_is\_fun\_eh?}
 
 
 
