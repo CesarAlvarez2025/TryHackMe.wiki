@@ -457,6 +457,7 @@ Great! We know that our exploit is landing as planned. Let's try to gain some mo
 First, let's search for and select the "mysql\_schemadump" module. What's the module's full name?
 
 auxiliary/scanner/mysql/mysql\_schemadump
+
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.007.png)
 
 
