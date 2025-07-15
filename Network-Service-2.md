@@ -395,13 +395,13 @@ As always, let's start out with a port scan, so we know what port the service we
 
 
 
-3306
+>3306
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.001.png)
 
 Good, now- we think we have a set of credentials. Let's double check that by manually connecting to the MySQL server. We can do this using the command "*mysql -h [IP] -u [username] -p*" 
 
-No answer needed
+>No answer needed
 
 
 
@@ -409,7 +409,7 @@ No answer needed
 
 Okay, we know that our login credentials work. Lets quit out of this session with "exit" and launch up Metasploit.
 
-No answer needed
+>No answer needed
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.002.png)
 
@@ -424,7 +424,7 @@ We're going to be using the "mysql\_sql" module.
 
 Search for, select and list the options it needs. What three options do we need to set? (in descending order).
 
-PASSWORD/RHOSTS/USERNAME
+>PASSWORD/RHOSTS/USERNAME
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.004.png)
 
@@ -434,7 +434,7 @@ PASSWORD/RHOSTS/USERNAME
 
 Run the exploit. By default it will test with the "select version()" command, what result does this give you?
 
-8\.0.42-0ubuntu0.20.04.1
+>8\.0.42-0ubuntu0.20.04.1
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.005.png)
 
@@ -444,7 +444,7 @@ Run the exploit. By default it will test with the "select version()" command, wh
 
 Great! We know that our exploit is landing as planned. Let's try to gain some more ambitious information. Change the "sql" option to "show databases". how many databases are returned?
 
-4
+>4
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.006.png)
 
@@ -461,7 +461,7 @@ auxiliary/scanner/mysql/mysql\_schemadump![](https://github.com/CesarAlvarez2025
 
 Great! Now, you've done this a few times by now so I'll let you take it from here. Set the relevant options, run the exploit. What's the name of the last table that gets dumped?
 
-x$waits\_global\_by\_latency
+>x$waits\_global\_by\_latency
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.008.png)
 
@@ -472,7 +472,7 @@ x$waits\_global\_by\_latency
 
 Awesome, you have now dumped the tables, and column names of the whole database. But we can do one better... search for and select the "mysql\_hashdump" module. What's the module's full name?
 
-auxiliary/scanner/mysql/mysql\_hashdump
+>auxiliary/scanner/mysql/mysql\_hashdump
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.010.png)
 
@@ -480,7 +480,7 @@ auxiliary/scanner/mysql/mysql\_hashdump
 
 Again, I'll let you take it from here. Set the relevant options, run the exploit. What non-default user stands out to you?
 
-Carl
+>Carl
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.012.png)
 
@@ -488,7 +488,7 @@ Another user! And we have their password hash. This could be very interesting. C
 
 What is the user/hash combination string?
 
-carl:\*EA031893AA21444B170FC2162A56978B8CEECE18
+>carl:\*EA031893AA21444B170FC2162A56978B8CEECE18
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.013.png)
 
@@ -496,7 +496,7 @@ carl:\*EA031893AA21444B170FC2162A56978B8CEECE18
 
 Now, we need to crack the password! Let's try John the Ripper against it using: "john hash.txt" what is the password of the user we found?
 
-Doggie
+>Doggie
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.014.png)
 
@@ -505,7 +505,7 @@ Awesome. Password reuse is not only extremely dangerous, but extremely common. W
 
 What's the contents of MySQL.txt
 
-THM{congratulations\_you\_got\_the\_mySQL\_flag}![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.015.png)
+>THM{congratulations\_you\_got\_the\_mySQL\_flag}![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.015.png)
 
 
 
