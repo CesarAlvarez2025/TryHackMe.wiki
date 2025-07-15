@@ -385,7 +385,7 @@ What major social network uses MySQL as their back-end database? This will requi
 ***	
 
 
-***Task 9 - Enumerating MySQL***
+#  ***Task 9 - Enumerating MySQL***
 
 As always, let's start out with a port scan, so we know what port the service we're trying to attack is running on. What port is MySQL using?
 
@@ -446,7 +446,7 @@ Great! We know that our exploit is landing as planned. Let's try to gain some mo
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.006.png)
 
-***Task 10  –  Exploiting MySQL***
+#  ***Task 10  –  Exploiting MySQL***
 
 First, let's search for and select the "mysql\_schemadump" module. What's the module's full name?
 
