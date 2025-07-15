@@ -456,7 +456,8 @@ Great! We know that our exploit is landing as planned. Let's try to gain some mo
 
 First, let's search for and select the "mysql\_schemadump" module. What's the module's full name?
 
-auxiliary/scanner/mysql/mysql\_schemadump![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.007.png)
+auxiliary/scanner/mysql/mysql\_schemadump
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.007.png)
 
 
 Great! Now, you've done this a few times by now so I'll let you take it from here. Set the relevant options, run the exploit. What's the name of the last table that gets dumped?
@@ -505,7 +506,8 @@ Awesome. Password reuse is not only extremely dangerous, but extremely common. W
 
 What's the contents of MySQL.txt
 
->THM{congratulations\_you\_got\_the\_mySQL\_flag}![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.015.png)
+>THM{congratulations\_you\_got\_the\_mySQL\_flag}
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.9f9c8a77-98f1-49cd-ba7e-e793dadf5711.015.png)
 
 
 
