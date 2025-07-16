@@ -1,8 +1,6 @@
 Bienvenido a la Wiki de la salas de TracHackMe Free!
 
-
-
-![Principal](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/principal2.jpg)
+![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/index.jpg)
 
 
 Salas Terminadas
