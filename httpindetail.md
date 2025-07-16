@@ -3,7 +3,7 @@
 
 What does HTTP stand for?
 
-HyperText Transfer Protocol
+>HyperText Transfer Protocol
 
 
 
@@ -11,7 +11,7 @@ HyperText Transfer Protocol
 
 What does the S in HTTPS stand for?
 
-secure
+>secure
 
 
 
@@ -19,7 +19,7 @@ secure
 
 On the mock webpage on the right there is an issue, once you've found it, click on it. What is the challenge flag?
 
-THM{INVALID\_HTTP\_CERT}
+>THM{INVALID\_HTTP\_CERT}
 
 Hacemos click en el candando tachado que indica que no tiene certificado la pagina lo cual no es segura
 
@@ -33,13 +33,13 @@ Hacemos click en el candando tachado que indica que no tiene certificado la pagi
 
 What HTTP protocol is being used in the above example?
 
-HTTP/1.1
+>HTTP/1.1
 
 
 
 What response header tells the browser how much data to expect?
 
-Content-Length
+>Content-Length
 
 
 
@@ -49,7 +49,7 @@ Content-Length
 
 What method would be used to create a new user account?
 
-post
+>post
 
 
 
@@ -57,7 +57,7 @@ post
 
 What method would be used to update your email address?
 
-put
+>put
 
 
 
@@ -65,7 +65,7 @@ put
 
 What method would be used to remove a picture you've uploaded to your account?
 
-delete
+>delete
 
 
 
@@ -81,14 +81,14 @@ Get
 
 What response code might you receive if you've created a new user or blog post article?
 
-201
+>201
 
 
 
 
 What response code might you receive if you've tried to access a page that doesn't exist?
 
-404
+>404
 
 
 
@@ -96,7 +96,7 @@ What response code might you receive if you've tried to access a page that doesn
 
 What response code might you receive if the web server cannot access its database and the application crashes?
 
-503
+>503
 
 
 
@@ -104,14 +104,14 @@ What response code might you receive if the web server cannot access its databas
 
 What response code might you receive if you try to edit your profile without logging in first?
 
-401
+>401
 
 
 # _Task 5  - headers_
 
 What header tells the web server what browser is being used?
 
-User-Agent
+>User-Agent
 
 
 
@@ -119,7 +119,7 @@ User-Agent
 
 What header tells the browser what type of data is being returned?
 
-Content-Type
+>Content-Type
 
 
 
@@ -127,20 +127,20 @@ Content-Type
 
 What header tells the web server which website is being requested?
 
-Host
+>Host
 
 # _Task 6 – Cookies_
 
 Which header is used to save cookies to your computer?
 
-Set-Cookie
+>Set-Cookie
 
 
 # _Task 7 - Making Requests_
 
 Make a GET request to /room page
 
-THM{YOU'RE_IN_THE_ROOM}
+>THM{YOU'RE_IN_THE_ROOM}
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.59edae68-eb3c-4a47-9ea8-60fcfc8cd791.002.png)
 
@@ -149,7 +149,7 @@ THM{YOU'RE_IN_THE_ROOM}
 Make a GET request to /blog page and set the id parameter to 1
 Note: Use the gear button on the right to manage URI parameters
 
-THM{YOU_FOUND_THE_BLOG}
+>THM{YOU_FOUND_THE_BLOG}
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.59edae68-eb3c-4a47-9ea8-60fcfc8cd791.004.png)
 
@@ -157,7 +157,7 @@ THM{YOU_FOUND_THE_BLOG}
 
 Make a DELETE request to /user/1 page
 
-THM{USER_IS_DELETED}
+>THM{USER_IS_DELETED}
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.59edae68-eb3c-4a47-9ea8-60fcfc8cd791.006.png)
 
@@ -166,7 +166,7 @@ THM{USER_IS_DELETED}
 Make a PUT request to /user/2 page with the username parameter set to admin
 Note: Use the gear button on the right to manage body parameters
 
-THM{USER_HAS_UPDATED}
+>THM{USER_HAS_UPDATED}
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.59edae68-eb3c-4a47-9ea8-60fcfc8cd791.008.png)
 
@@ -174,7 +174,7 @@ THM{USER_HAS_UPDATED}
 
 Make a POST request to /login page with the username of thm and a password of letmein
 Note: Use the gear button on the right to manage body parameters
-THM{HTTP_REQUEST_MASTER}
+>THM{HTTP_REQUEST_MASTER}
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.59edae68-eb3c-4a47-9ea8-60fcfc8cd791.010.png)
 
