@@ -1,4 +1,4 @@
-Task 1 - What is HTTP(S)?
+# _Task 1 - What is HTTP(S)?_
 
 
 What does HTTP stand for?
@@ -25,7 +25,11 @@ Hacemos click en el candando tachado que indica que no tiene certificado la pagi
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.59edae68-eb3c-4a47-9ea8-60fcfc8cd791.001.png)
 
-Task 2- Requests And Responses
+
+***
+
+
+# _Task 2- Requests And Responses_
 
 What HTTP protocol is being used in the above example?
 
@@ -37,7 +41,11 @@ What response header tells the browser how much data to expect?
 
 Content-Length
 
-Task 3 -HTTP Methods
+
+
+***
+
+# _Task 3 -HTTP Methods_
 
 What method would be used to create a new user account?
 
@@ -67,7 +75,8 @@ What method would be used to view a news article?
 
 Get
 
-Task 4 - HTTP Status Codes
+
+# _Task 4 - HTTP Status Codes_
 
 
 What response code might you receive if you've created a new user or blog post article?
@@ -97,7 +106,8 @@ What response code might you receive if you try to edit your profile without log
 
 401
 
-Task 5  - headers
+
+# _Task 5  - headers_
 
 What header tells the web server what browser is being used?
 
@@ -119,14 +129,14 @@ What header tells the web server which website is being requested?
 
 Host
 
-Task 6 – Cookies
+# _Task 6 – Cookies_
 
 Which header is used to save cookies to your computer?
 
 Set-Cookie
 
 
-Task 7 - Making Requests
+# _Task 7 - Making Requests_
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.59edae68-eb3c-4a47-9ea8-60fcfc8cd791.002.png)
 
