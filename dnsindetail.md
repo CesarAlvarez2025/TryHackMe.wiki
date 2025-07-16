@@ -1,14 +1,16 @@
 
 
-***Task 1 - What is DNS?***
+# ***Task 1 - What is DNS?***
 
 What does DNS stand for?
 
 Domain Name System
 
 
+***
 
-***Task 2 -  Domain Hierarchy***
+
+# ***Task 2 -  Domain Hierarchy***
 
 What is the maximum length of a subdomain?
 
@@ -38,7 +40,10 @@ What type of TLD is .co.uk?
 
 ccTLD
 
-***Task 3 -  Record Types***
+
+***
+
+# ***Task 3 -  Record Types***
 
 What type of record would be used to advise where to send email?
 
@@ -53,7 +58,9 @@ What type of record handles IPv6 addresses?
 
 AAAA
 
-***Task 4 - Making A Request***
+***
+
+# ***Task 4 - Making A Request***
 
 What field specifies how long a DNS record should be cached for?
 
@@ -75,7 +82,9 @@ What type of server holds all the records for a domain?
 
 authoritative
 
-***Task 5 – Practical***
+***
+
+# ***Task 5 – Practical***
 
 What is the CNAME of shop.website.thm?
 
