@@ -1,5 +1,6 @@
 Repositorio de resoluciones de salas de la plataforma TryHackMe
 
+![Principal](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/principal2.jpg)
 
 
 Salas Terminadas
