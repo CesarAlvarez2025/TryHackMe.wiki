@@ -139,6 +139,7 @@ Set-Cookie
 # _Task 7 - Making Requests_
 
 Make a GET request to /room page
+
 THM{YOU'RE_IN_THE_ROOM}
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.59edae68-eb3c-4a47-9ea8-60fcfc8cd791.002.png)
@@ -147,6 +148,7 @@ THM{YOU'RE_IN_THE_ROOM}
 
 Make a GET request to /blog page and set the id parameter to 1
 Note: Use the gear button on the right to manage URI parameters
+
 THM{YOU_FOUND_THE_BLOG}
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.59edae68-eb3c-4a47-9ea8-60fcfc8cd791.004.png)
@@ -154,6 +156,7 @@ THM{YOU_FOUND_THE_BLOG}
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.59edae68-eb3c-4a47-9ea8-60fcfc8cd791.005.png)
 
 Make a DELETE request to /user/1 page
+
 THM{USER_IS_DELETED}
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.59edae68-eb3c-4a47-9ea8-60fcfc8cd791.006.png)
@@ -162,6 +165,7 @@ THM{USER_IS_DELETED}
 
 Make a PUT request to /user/2 page with the username parameter set to admin
 Note: Use the gear button on the right to manage body parameters
+
 THM{USER_HAS_UPDATED}
 
 ![](https://github.com/CesarAlvarez2025/TryHackMe/blob/main/imagenes/Aspose.Words.59edae68-eb3c-4a47-9ea8-60fcfc8cd791.008.png)
